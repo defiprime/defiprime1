@@ -5,8 +5,8 @@ lastmod: '2019-04-01'
 layout: page
 title: Staking & Restaking
 h1title: Staking & Restaking
-pagetitle: Best Liquid Staking and Restaking Protocols in 2026
-metadescription: Directory of the leading liquid staking, restaking and Bitcoin staking protocols by value locked, plus validator operators for direct delegation.
+pagetitle: Best Crypto and DeFi Staking Platforms in 2026
+metadescription: "The best crypto staking platforms by value locked: liquid staking, restaking and Bitcoin staking protocols, plus validator operators for direct delegation."
 filter-by: filter
 category: products
 og: /images/og-staking.png

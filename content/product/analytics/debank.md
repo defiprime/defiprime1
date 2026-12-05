@@ -2,6 +2,7 @@
 url: /product/debank.html
 git-date: '2020-04-10T12:23:16-07:00'
 product-title: DeBank
+pagetitle: "DeBank Review: Multi-Chain DeFi Portfolio Tracker"
 product-url: https://debank.com/claim?r=112920
 image: /images/output_md/debank.com.png
 ecosystem: ethereum, polygon, bsc, gnosis, fantom, avalanche, arbitrum, optimism, base

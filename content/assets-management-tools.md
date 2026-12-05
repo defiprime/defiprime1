@@ -5,8 +5,8 @@ lastmod: '2019-04-01'
 layout: page
 title: Wallets & Portfolio
 h1title: Wallets & Portfolio
-pagetitle: Best Crypto Wallets and DeFi Portfolio Tools in 2026
-metadescription: Directory of the leading self-custody wallets, portfolio trackers, automation tools and multisigs for managing DeFi positions across chains.
+pagetitle: Best DeFi Wallets and Portfolio Trackers in 2026
+metadescription: "The best DeFi wallets for managing positions across chains: self-custody wallets, portfolio trackers, automation tools and multisigs."
 category: products
 og: /images/og-assets-management-tools.png
 cards: assets-management-tools

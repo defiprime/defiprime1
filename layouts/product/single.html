@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-  <title>{{ index .Params "product-title" }} - Crypto Project Reviews. What is {{ index .Params "product-title" }}?</title>
+  <title>{{ with .Params.pagetitle }}{{ . }}{{ else }}{{ index .Params "product-title" }} - Crypto Project Reviews. What is {{ index .Params "product-title" }}?{{ end }}</title>
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link rel="preconnect" href="https://google-analytics.com">
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="preload" as="style">
   <link rel="stylesheet" href="{{ "/assets/css/main.css" | relURL }}">
   <link rel="canonical" href="{{ partial "page-url.html" . }}">
-  <meta property="og:title" content="{{ index .Params "product-title" }} - Reviews. What is {{ index .Params "product-title" }}?" />
+  <meta property="og:title" content="{{ with .Params.pagetitle }}{{ . }}{{ else }}{{ index .Params "product-title" }} - Reviews. What is {{ index .Params "product-title" }}?{{ end }}" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="{{ partial "page-url.html" . }}" />
   <meta property="og:description"
@@ -39,7 +39,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@defiprime">
   <meta name="twitter:creator" content="@defiprime">
-  <meta name="twitter:title" content="{{ index .Params "product-title" }} - Reviews. What is {{ index .Params "product-title" }}?">
+  <meta name="twitter:title" content="{{ with .Params.pagetitle }}{{ . }}{{ else }}{{ index .Params "product-title" }} - Reviews. What is {{ index .Params "product-title" }}?{{ end }}">
   <meta name="twitter:description"
     {{ printf `content="%s"` (partial "jekyll-truncate.html" (slice (index .Params "product-description") 300)) | safeHTMLAttr }}>
   <meta name="twitter:image" content="{{ $siteUrl }}{{ .Params.image }}">
