@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-  <title>{{ index .Params "product-title" }} - Crypto Project Reviews. What is {{ index .Params "product-title" }}?</title>
+  <title>{{ with .Params.pagetitle }}{{ . }}{{ else }}{{ index .Params "product-title" }} - Crypto Project Reviews. What is {{ index .Params "product-title" }}?{{ end }}</title>
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link rel="preconnect" href="https://google-analytics.com">
   <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
