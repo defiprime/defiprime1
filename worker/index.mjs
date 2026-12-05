@@ -40,11 +40,20 @@ function tagPageAtHtmlUrl(request, env, url) {
   return env.ASSETS.fetch(new Request(extensionless, request));
 }
 
+const HTML_HANDLING_REDIRECT_STATUS = 307;
+
+async function withPermanentHtmlHandlingRedirect(request, env) {
+  const response = await env.ASSETS.fetch(request);
+  if (response.status !== HTML_HANDLING_REDIRECT_STATUS) return response;
+  return new Response(null, { status: 301, headers: response.headers });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/api/listing") return listing(request, env);
     if (url.pathname.startsWith("/t/") && url.pathname.endsWith(".html")) return tagPageAtHtmlUrl(request, env, url);
+    if (url.pathname.endsWith(".html") || url.pathname.endsWith("/")) return withPermanentHtmlHandlingRedirect(request, env);
     return env.ASSETS.fetch(request);
   },
 };
