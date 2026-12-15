@@ -1,11 +1,11 @@
 ---
-date: 2026-12-15T11:26:38+00:00
+date: 2027-01-12T13:00:00+00:00
 git-date:
 layout: blog
-title: "Best Stablecoin Yield in 2026: Where to Earn on $USDC"
-pagetitle: "Best Stablecoin Yield in 2026: Where to Earn on $USDC"
+title: "Best Stablecoin Yield in 2027: Where to Earn on $USDC"
+pagetitle: "Best Stablecoin Yield in 2027: Where to Earn on $USDC"
 url: /where-to-earn-yield-on-stablecoins.html
-h1title: "Where to Earn Yield on Stablecoins in 2026"
+h1title: "Where to Earn Yield on Stablecoins in 2027"
 metadescription: "Stablecoin yield compared: Aave, Morpho vaults, $sUSDS, Spark, Maple, $sUSDe, $USDY, Aave App, MetaMask Money, Coinbase, PayPal, Kraken and Binance."
 category: blog
 featured-image: /images/blog/where-to-earn-yield-on-stablecoins-ogp.png
