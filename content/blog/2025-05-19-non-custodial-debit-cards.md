@@ -1,5 +1,5 @@
 ---
-git-date: 2026-10-05T12:00:00+00:00
+git-date: 2026-12-15T12:00:00+00:00
 layout: blog
 title: "Best Non-Custodial Crypto Debit Cards in 2026"
 url: /non-custodial-crypto-debit-cards.html
@@ -8,12 +8,12 @@ pagetitle: "Best Non-Custodial Crypto Debit Cards in 2026"
 metadescription: "Non-custodial crypto cards compared for 2026: Ether.fi Cash, MetaMask Card, Exa, Tangem Pay, Phantom, Ethena Pay, Plasma One, Bleap and more. Fees, rewards, regions."
 category: blog
 featured-image: /images/blog/card-og.png
-intro: "A practical guide to crypto debit and credit cards that spend from a wallet or contract you control. We compare Ether.fi Cash, MetaMask Card, Exa, Tangem Pay, Phantom Cash, Ethena Pay, Plasma One, Bleap, Avici, Tria and COCA on fees, rewards, chains and regions, and cover which cards from our 2025 list are gone."
+intro: "A practical guide to crypto debit and credit cards that spend from a wallet or contract you control. We compare Ether.fi Cash, MetaMask Card, Exa, Tangem Pay, Phantom Cash, Ethena Pay, Plasma One, Bleap, Avici, Tria, COCA and Oobit on fees, rewards, chains and regions, and cover which cards from our 2025 list are gone."
 author: sawinyh
 tags: ["Guide", "Payments"]
 ---
 
-*Updated October 5, 2026. The first version of this guide was published in May 2025. Since then Cypher has closed, the Gnosis Pay card is shutting down, and several new self-custodial cards have launched. Fees, tiers and regions below were read from each program's own docs and terms in early October 2026. Card programs change their terms often, so check the app before you sign up.*
+*Updated December 15, 2026. The first version of this guide was published in May 2025. Since then Cypher has closed and several new self-custodial cards have launched. Fees, tiers and regions below were read from each program's own docs and terms in early October 2026, and for Oobit in December 2026. Card programs change their terms often, so check the app before you sign up.*
 
 ## What Counts as a Non-Custodial Crypto Card
 
@@ -23,7 +23,7 @@ So this guide uses a looser and more useful test: **the card program should not 
 
 Almost every card below comes with the same two caveats.
 
-- **Most of them run on the same plumbing.** [Rain](/product/rain) is the program manager or issuing partner for Ether.fi Cash, Exa, Tangem Pay, Ethena Pay, Plasma One, Avici and Tria, and the issuer named in most of their terms is Third National, a Puerto Rico money transmitter. Behind most of this market sit a single company's contracts and compliance decisions.
+- **Most of them run on the same plumbing.** [Rain](/product/rain) is the program manager or issuing partner for Ether.fi Cash, Exa, Tangem Pay, Ethena Pay, Plasma One, Avici, Tria and Oobit, and the issuer named in most of their terms is Third National, a Puerto Rico money transmitter. Behind most of this market sit a single company's contracts and compliance decisions.
 - **"Your own contract" can still be someone else's code.** On August 28, 2026 an attacker drained $500,859.22 from 1,685 Avici users through a Rain-run Solana card contract. Rain covered the refunds. Nobody's wallet keys were stolen; the money was in the card collateral contract.
 
 We cover both in detail, with the terms of 18 card programs side by side, in [Crypto Cards in 2026: Who Holds the Money Before the Swipe](/crypto-cards-who-holds-the-money.html). This page is the practical companion: which card to get, what it costs, and where it works.
@@ -114,11 +114,11 @@ Its strength is funding breadth. You can top up from Bitcoin, Ethereum, Polygon,
 
 [COCA](https://coca.xyz) is an MPC wallet with a Visa card. Its terms say "you are solely in control of your Digital Assets. Coca has no control over your NCW." Wirex provided the card infrastructure at launch in 2024. Cashback runs from 1% on the free Starter tier to 8% on Elite, which needs 30,000 staked COCA, and there is a 50% rebate on one subscription per category each month (capped at $70). COCA serves the UK, EEA, Asia, South America, the Middle East and Africa. Its site does not list the US. It does not publish a fee schedule outside the app.
 
-## Gnosis Pay Is Shutting Down
+## Oobit
 
-The Gnosis Pay card was the original self-custodial card, built on a Safe smart account on Gnosis Chain, and the card our 2025 guide called a popular option for users outside the US. It is closing. Gnosis Pay says that ["the Gnosis Pay card and web app both stop on 20 December 2026"](https://help.gnosispay.com/articles/8169303866-what-is-happening-to-gnosis-pay). After that the web app only allows withdrawals, and funds in your Safe have no withdrawal deadline. GNO cashback ended on September 30. The card also had a security incident in June 2026 that forced users to migrate to a new card Safe.
+The [Oobit Crypto Card](https://www.oobit.com/crypto-card) is a virtual Visa card issued by Third National through Rain, and it can be funded two ways. By default you spend from your Oobit balance, which Oobit's terms call "custodial assets held by Oobit for your benefit." The self-custodial path is **DePay**: you connect MetaMask, Trust Wallet, Phantom, Base or another self-custody wallet, sign one spending approval, and Oobit says each purchase takes the exact amount from your wallet at checkout. Its US card terms describe a different setup, with collateral held in smart contracts and three business days' notice to withdraw it. Only DePay fits this guide, and Oobit says it "is rolling out gradually," so check that your account has it before you rely on it.
 
-Gnosis Pay is steering users to partner apps. Euro accounts can move to Rebind, which keeps the IBAN but says its card itself is not self-custodial. Dollar accounts go to MiniPay on Celo (a new account with no Safe) or Picnic in Brazil. Card services through Zeal also end by December 20.
+DePay spends stablecoins such as USDT and USDC on EVM networks and Solana. Oobit's own pages list different networks, so check the app. The card works with Apple Pay and Google Wallet, including at contactless ATMs. There is no issuance, monthly or annual fee. Each purchase costs 1% (minimum $0.25), payments in other currencies may add up to 1.5% for conversion, and ATM withdrawals cost 2.5%. Cashback is 5% on purchases paid in USDT, on up to $200 of spend a month, paid in Tether Gold (XAUT), or in USDT for US residents. Purchases paid in Oobit's OOB token earn 10% in OOB, up to $100 of cashback a month. Cashback goes to a rewards balance you can spend on the card but not withdraw. Oobit says it is available in [81 countries and territories](https://support.oobit.com/en/articles/15262464-is-oobit-available-in-my-country), including the UK, most of the EEA and most US states. KYC is required.
 
 ## Cards From Our 2025 List That Are Gone or Reclassified
 
@@ -143,15 +143,14 @@ Gnosis Pay is steering users to partner apps. Euro accounts can move to Rebind, 
 | [Avici](https://avici.money) | Solana | $15 to $75 | 0% markup + Visa | Not documented | 30 states | Live |
 | [Tria](https://tria.so) | BTC, EVM chains, Aptos, Solana | In app | Not documented | In app | Not documented | Live |
 | [COCA](https://coca.xyz) | EVM chains | Free (Starter) | Not documented | 1% to 8%, top tiers need staked COCA | Not listed | Live |
-| Gnosis Pay | Gnosis Chain | n/a | n/a | Ended Sept 30 | No | Closes Dec 20, 2026 |
+| [Oobit](https://www.oobit.com/crypto-card) | EVM chains, Solana (DePay) | Free | 1% per purchase, up to 1.5% non-USD | 5% in XAUT on USDT, 10% in OOB, capped | Most states | Live; DePay rolling out |
 
 ## Which Card Should You Pick
 
-- **You want to keep using your existing wallet:** MetaMask Card, if signups are open where you live. It is the only card here that spends straight from your own address without a separate deposit.
+- **You want to keep using your existing wallet:** MetaMask Card, if signups are open where you live. It is the only card here that spends straight from your own address, with no separate deposit, for every user. Oobit's DePay does the same where your account has it.
 - **You hold ETH or other crypto and don't want to sell it:** Ether.fi Cash in Borrow Mode, or Exa if you want fixed installments.
 - **You are in the US:** Phantom Cash for a simple free stablecoin card, Tangem Pay if you already use a Tangem wallet, or Ether.fi Cash for rewards.
 - **You are in Europe:** Bleap for no fees and the clearest insolvency protection, or Ether.fi Cash for higher cashback.
 - **You are chasing rewards:** Ethena Pay pays 4% to 5% on everyday spend plus yield on your balance, but it is a beta, pays in AVAX, and is not available in the US or EU.
-- **You were a Gnosis Pay user:** move your funds before December 20, and treat the partner apps as new products with their own custody terms, not as the same card.
 
 Whatever you pick, keep only spending money on the card. Every program here relies on smart contracts, a program manager and an issuer you don't control, and August showed that the contract holding your card balance can fail even when your wallet keys are safe.
