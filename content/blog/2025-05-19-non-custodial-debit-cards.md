@@ -143,7 +143,7 @@ DePay spends stablecoins such as USDT and USDC on EVM networks and Solana. Oobit
 | [Avici](https://avici.money) | Solana | $15 to $75 | 0% markup + Visa | Not documented | 30 states | Live |
 | [Tria](https://tria.so) | BTC, EVM chains, Aptos, Solana | In app | Not documented | In app | Not documented | Live |
 | [COCA](https://coca.xyz) | EVM chains | Free (Starter) | Not documented | 1% to 8%, top tiers need staked COCA | Not listed | Live |
-| [Oobit](https://www.oobit.com/crypto-card) | EVM chains, Solana (DePay) | Free | 1% per purchase, up to 1.5% non-USD | 5% in XAUT on USDT, 10% in OOB, capped | Most states | Live; DePay rolling out |
+| [Oobit](https://www.oobit.com/crypto-card) | EVM chains, Solana (DePay) | Free | Up to 1.5% | 5% in XAUT on USDT, 10% in OOB, capped | Most states | Live; DePay rolling out |
 
 ## Which Card Should You Pick
 
