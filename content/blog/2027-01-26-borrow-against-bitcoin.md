@@ -1,11 +1,11 @@
 ---
-date: 2026-12-15T11:42:04+00:00
+date: 2027-01-26T13:00:00+00:00
 git-date:
 layout: blog
-title: "Best Ways to Borrow Against Bitcoin in 2026"
+title: "Best Ways to Borrow Against Bitcoin in 2027"
 url: /borrow-against-bitcoin.html
-h1title: "How to Borrow Against Bitcoin in 2026"
-pagetitle: "Best Ways to Borrow Against Bitcoin in 2026"
+h1title: "How to Borrow Against Bitcoin in 2027"
+pagetitle: "Best Ways to Borrow Against Bitcoin in 2027"
 metadescription: "Bitcoin-backed loans compared: Coinbase, Kraken, Morpho, Aave, Spark, Debifi, Firefish, Lygos, Ledn, Strike, Xapo, Arch, Figure and Nexo. LTV, rates, custody."
 category: blog
 featured-image: /images/blog/borrow-against-bitcoin-ogp.png
@@ -23,7 +23,7 @@ Every bitcoin-backed loan works the same way on the surface: you lock $BTC, you 
 - **Who holds the actual bitcoin?** Onchain lending markets cannot hold native $BTC. They take a wrapped token such as $cbBTC or $WBTC, which is only as good as the custodian or signer group holding the real coins behind it. Centralized lenders hold your bitcoin themselves or through a custodian they pick. A small group of lenders keep it on the Bitcoin chain in a multisig or contract you co-sign.
 - **Can anyone lend out or pledge your collateral?** On pooled markets like [Aave](/product/aave.html), supplied collateral sits in the same pool other users borrow from. Aave's help center says supplied tokens are "[made available for borrowers](https://aave.com/help/supplying/supply-tokens)." In [Morpho](/product/morpho.html) markets, Morpho's docs say "[the collateral supplied is not rehypothecated](https://docs.morpho.org/learn/concepts/blue/irm/)" and that supplying it "[does not generate yield](https://docs.morpho.org/build/borrow/concepts/ltv/)." With a centralized lender, the loan agreement decides, and the wording ranges from flat promises never to lend your bitcoin to a right to re-post it to a funding partner.
 
-Then check the gap between the LTV you start at and the LTV where liquidation begins, because this year it closed fast. DefiLlama priced $BTC at $87,515 on January 1, 2026, and at $45,378 on December 15. A loan opened on January 1 at 50% LTV would now sit at about 96% before interest, past the liquidation line of every lender in this guide that liquidates on price. The same loan opened at 30% would sit at about 58%.
+Then check the gap between the LTV you start at and the LTV where liquidation begins, because in 2026 it closed fast. DefiLlama priced $BTC at $87,515 on January 1, 2026, and at $45,378 on December 15. A loan opened on January 1 at 50% LTV would now sit at about 96% before interest, past the liquidation line of every lender in this guide that liquidates on price. The same loan opened at 30% would sit at about 58%.
 
 For the wider lending market, see our [decentralized lending](/decentralized-lending.html) directory and the [bitcoin](/bitcoin.html) page. Our 2020 piece on [crypto loans without collateral](/crypto-loans-without-collateral.html) covers flash loans and credit delegation, which this guide does not.
 
