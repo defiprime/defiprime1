@@ -20,7 +20,7 @@ tags: ["Guide", "Yield"]
 
 A stablecoin does nothing on its own. If it pays you, somebody else is paying, and the useful question is who, and what happens to your dollar if they can't.
 
-Start with the benchmark. On December 14, 2026 the 13-week US Treasury bill yielded 4.39% on a coupon-equivalent basis, according to the Treasury's [daily bill rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026). The next morning, $USDC supplied to Aave's main Ethereum market earned about 3.16% and the Sky Savings Rate was 3.80%. The plainest DeFi rates sat below a T-bill, which is the gap we wrote about in [The 40 Basis Point Illusion](/defi-yield-risk-premium.html).
+The benchmark is the 13-week US Treasury bill, which yielded 4.39% on a coupon-equivalent basis on December 14, 2026, according to the Treasury's [daily bill rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_bill_rates&field_tdr_date_value=2026). The next morning, $USDC supplied to Aave's main Ethereum market earned about 3.16% and the Sky Savings Rate was 3.80%. The plainest DeFi rates sat below a T-bill, which is the gap we wrote about in [The 40 Basis Point Illusion](/defi-yield-risk-premium.html).
 
 Almost every product below gets its yield from one of four places:
 
@@ -29,7 +29,7 @@ Almost every product below gets its yield from one of four places:
 - **Trading carry.** Ethena earns funding and basis from hedged derivatives positions. When that carry turns negative, Ethena's Reserve Fund is meant to absorb it, and past that, the backing.
 - **The company paying you.** Coinbase, PayPal, Kraken and Phantom pay rewards themselves to keep your balance on their platform. Coinbase calls its program a loyalty program it funds. You don't lose principal to the reward, but your dollars sit in a custodial account or a company-issued stablecoin, and the rate can vanish with a notice email.
 
-So the test for this guide is simple: **where does the yield come from, and who can lose the principal?** A rate well above the T-bill means someone is taking a risk the T-bill doesn't carry: borrower credit, leverage, derivatives funding, a curator's judgement, or a subsidy that will be withdrawn. Each section names which.
+A rate well above the T-bill means someone is taking a risk the T-bill doesn't carry: borrower credit, leverage, derivatives funding, a curator's judgement, or a subsidy that will be withdrawn. For each product below we name where the yield comes from and who can lose the principal.
 
 ## Aave
 
@@ -39,7 +39,7 @@ So the test for this guide is simple: **where does the yield come from, and who 
 
 That condition was tested on October 29, 2026. After the Binance hot-wallet exploit, Aave's guardians froze 175 V3 reserves across 16 networks and 117 V4 reserves so the attacker couldn't use stolen funds as collateral. Withdrawals and repayments stayed open, and Aave's [incident thread](https://governance.aave.com/t/binance-hot-wallet-exploit-aaves-response/25954) says the exploiter's position was over-collateralised and did not put suppliers at risk. But with new supply frozen, every withdrawal pushed utilisation up, and the thread reports it reached 92% to 100% on some reserves. Guardians began a four-wave unfreeze the following day. Our [coverage of the freeze](/aave-freezes-markets-after-binance-breach.html) has the details.
 
-**The clearest price of risk in DeFi.** Aave also lets you stake your $aUSDC in Umbrella, its backstop. On December 15 that position earned about 5.68%, roughly 2.5 points more than plain supply. The extra yield is payment for this, in Aave's [own words](https://aave.com/help/umbrella/stake): stakers accept "that their assets may be slashed in the event of a shortfall to cover any protocol deficits." Slashing is automatic and each staked asset covers only its own market on the same network. Taking the 5.68% makes you an insurer for Aave's $USDC market.
+**Umbrella staking.** Aave also lets you stake your $aUSDC in Umbrella, its backstop. On December 15 that position earned about 5.68%, roughly 2.5 points more than plain supply, which makes it the clearest price of risk in DeFi. Stakers earn the extra yield by accepting, in Aave's [own words](https://aave.com/help/umbrella/stake), "that their assets may be slashed in the event of a shortfall to cover any protocol deficits." Slashing is automatic and each staked asset covers only its own market on the same network, so taking the 5.68% makes you an insurer for Aave's $USDC market.
 
 ## Morpho Vaults
 
@@ -71,7 +71,7 @@ Deposit $USDS into Sky's savings module and you get $sUSDS, which grows at the S
 
 [Ethena](/product/ethena)'s $sUSDe is staked $USDe, a synthetic dollar backed by hedged positions and other assets. DefiLlama showed about 5.56% on December 15, and the staking contract held about 850.4 million $USDe at block 26,635,356. Ethena's [revenue page](https://docs.ethena.fi/backing-assets/protocol-revenue) lists four sources: funding and basis on hedged trades, lending, tokenized real-world assets, and rewards on stablecoin holdings.
 
-**Who can lose the principal.** Ethena's design pushes losses away from stakers first: its [rewards page](https://docs.ethena.fi/protocol-overview/rewards-mechanism) says "periods of negative protocol revenue are not passed on to sUSDe," and a Reserve Fund is meant to absorb them. The fine print matters. Rewards are discretionary, and Ethena's [Reserve Fund page](https://docs.ethena.fi/protocol-overview/reserve-fund) says "The percentage of revenue allocated to the Reserve Fund is currently 0%." If negative funding, an exchange failure or a custodian failure outran the fund, the loss would hit $USDe backing, which every holder shares.
+**Who can lose the principal.** Ethena's design pushes losses away from stakers first: its [rewards page](https://docs.ethena.fi/protocol-overview/rewards-mechanism) says "periods of negative protocol revenue are not passed on to sUSDe," and a Reserve Fund is meant to absorb them. But rewards are discretionary, and Ethena's [Reserve Fund page](https://docs.ethena.fi/protocol-overview/reserve-fund) says "The percentage of revenue allocated to the Reserve Fund is currently 0%." If negative funding, an exchange failure or a custodian failure outran the fund, the loss would hit $USDe backing, which every holder shares.
 
 **Exits and access.** Ethena removed the $sUSDe unstaking cooldown in November ([our coverage](/ethena-susde-zero-cooldown.html)), and the contract's cooldown read zero at our block. Ethena's app [terms](https://docs.ethena.fi/resources/terms-of-service) list the United States among prohibited jurisdictions and say acquiring $sUSDe "is not offered to persons with their habitual residence or registered office in the European Union or the European Economic Area."
 
@@ -79,7 +79,7 @@ Deposit $USDS into Sky's savings module and you get $sUSDS, which grows at the S
 
 [Ondo](/product/ondo-usdy)'s $USDY is a token backed by short-term US Treasuries and bank deposits. Its [product page](https://ondo.finance/usdy) showed 3.85% on December 15, a rate "set monthly by Ondo." The structure is listed as debt issued by a bankruptcy-remote entity, Ondo Global Markets (BVI) Limited, and Ondo is explicit that the tokens "are not themselves US treasuries." It is issued on Ethereum, Solana, Arbitrum, Sui, Stellar, Sei, Mantle, Tempo and BNB Chain.
 
-**Who can lose the principal.** Not DeFi borrowers. Your exposure is to Ondo's issuer, its custodians and the legal ring-fence around the collateral. That is the closest thing to a T-bill on this list, and at 3.85% it pays a little less than the 4.39% bill rate.
+**Who can lose the principal.** Your exposure is to Ondo's issuer, its custodians and the legal ring-fence around the collateral. This is the closest thing to a T-bill on this list, and at 3.85% it pays a little less than the 4.39% bill rate.
 
 **Access.** $USDY is offered under Regulation S to non-US persons only. Minting and redeeming directly require onboarding with Ondo, and cash redemptions go by wire to non-US bank accounts.
 
@@ -103,27 +103,29 @@ The advertised rate is "up to 7.25% APY," with promotions such as referrals lift
 
 Phantom's Cash account holds $CASH, a dollar stablecoin, and Phantom's [FAQ](https://help.phantom.com/hc/en-us/articles/44800866087443) says the account is self-custodial and "Phantom and its payment partners cannot withdraw your Cash for you." $CASH in the account earns rewards.
 
-The rewards are paid by Phantom, not earned from lending. The program [terms](https://phantom.com/cash-rewards-terms) say "All Rewards under the Program are paid by PGI" (Phantom Global, Inc.), in $CASH. The rate is shown in the app and can vary by user, cohort, jurisdiction and balance. Phantom can change or end the program "with or without notice," and its aggregate liability for the program is capped at one hundred US dollars. Your principal risk is the $CASH issuer's reserves, not a borrower.
+Phantom pays these rewards itself rather than earning them from lending: the program [terms](https://phantom.com/cash-rewards-terms) say "All Rewards under the Program are paid by PGI" (Phantom Global, Inc.), in $CASH. The rate is shown in the app and can vary by user, cohort, jurisdiction and balance. Phantom can change or end the program "with or without notice," and its aggregate liability for the program is capped at one hundred US dollars. Your principal risk is the $CASH issuer's reserves, not a borrower.
 
 ## Ether.fi Liquid USD
 
 [Ether.fi](https://www.ether.fi/@0b0f6141)'s Liquid USD vault takes $USDC, $USDT or $USDT0 and spreads it across what its [docs](https://etherfi.gitbook.io/etherfi/liquid/liquid-usd-vault) call "a diversified basket of market-neutral stablecoin strategies across blue-chip DeFi protocols," on Veda's vault infrastructure. DefiLlama showed $liquidUSD at about 4.96% on December 15, with about $19.5 million deposited.
 
-Ether.fi's [help center](https://help.ether.fi/en/articles/517109-how-liquid-works) says platform fees usually run from 0% to 2% depending on the vault, withdrawals can be queued depending on liquidity and strategy state, and "Liquid is not risk-free." US members get a separate vault instead, LiquidReserve, open only to US residents outside New York. Its withdrawals take about three days, and it uses leverage and liquidity provision, which ether.fi says carry liquidation and impermanent loss risk. **Who can lose:** you, on the strategy manager's choices, across every protocol in the basket.
+Ether.fi's [help center](https://help.ether.fi/en/articles/517109-how-liquid-works) says platform fees usually run from 0% to 2% depending on the vault, withdrawals can be queued depending on liquidity and strategy state, and "Liquid is not risk-free." US members get a separate vault instead, LiquidReserve, open only to US residents outside New York. Its withdrawals take about three days, and it uses leverage and liquidity provision, which ether.fi says carry liquidation and impermanent loss risk.
+
+**Who can lose the principal.** You, on the strategy manager's choices, across every protocol in the basket.
 
 ## Coinbase and Coinbase Wallet
 
-Coinbase's [$USDC rewards](https://help.coinbase.com/en/coinbase/coinbase-staking/rewards/usd-coin-rewards-faq) are not lending. Its FAQ calls them "a loyalty program funded by Coinbase" and says "Coinbase does not use or lend your USDC without your instruction." In the United States, UK, Australia, Singapore, Andorra, Gibraltar, Guernsey, the Isle of Man and Jersey you must be a Coinbase One member. The [$USDC page](https://www.coinbase.com/usdc) advertised 3.90% "exclusively with Coinbase One," with plans "starting at $4.99/month." Rewards accrue daily and pay weekly, and Coinbase says rate changes usually take effect on the first of the month. No EU country appears on the eligible list.
+Coinbase's FAQ calls its [$USDC rewards](https://help.coinbase.com/en/coinbase/coinbase-staking/rewards/usd-coin-rewards-faq) "a loyalty program funded by Coinbase" and says "Coinbase does not use or lend your USDC without your instruction." In the United States, UK, Australia, Singapore, Andorra, Gibraltar, Guernsey, the Isle of Man and Jersey you must be a Coinbase One member. The [$USDC page](https://www.coinbase.com/usdc) advertised 3.90% "exclusively with Coinbase One," with plans "starting at $4.99/month." Rewards accrue daily and pay weekly, and Coinbase says rate changes usually take effect on the first of the month. No EU country appears on the eligible list.
 
-At 3.90%, the cheapest Coinbase One plan costs about $60 a year, so the membership only pays for itself on balances above roughly $1,540.
+The cheapest Coinbase One plan costs about $60 a year, so at 3.90% the membership only pays for itself on balances above roughly $1,540.
 
-Coinbase's self-custodial wallet app also pays $USDC rewards. Coinbase's wallet page now says "Base App is now Coinbase Wallet" and that it is "self-custodial" ([wallet.coinbase.com](https://wallet.coinbase.com/)). Under the Base app name, Coinbase's [rewards page](https://help.coinbase.com/en/base/rewards/rewards) paid rewards on balances of at least $1, required US users to link a Coinbase account, and required users elsewhere to attest they are outside the US. The rate is set by Coinbase and shown in the app.
+The self-custodial wallet app also pays $USDC rewards. Its page now says "Base App is now Coinbase Wallet" and that it is "self-custodial" ([wallet.coinbase.com](https://wallet.coinbase.com/)). Under the Base app name, Coinbase's [rewards page](https://help.coinbase.com/en/base/rewards/rewards) paid rewards on balances of at least $1, required US users to link a Coinbase account, and required users elsewhere to attest they are outside the US. The rate is set by Coinbase and shown in the app.
 
 **Who can lose.** On Coinbase, your principal is a custodial balance, so your risk is Coinbase itself. In the wallet app, the dollars sit under your own keys and Coinbase is only paying a reward.
 
 ## PayPal $PYUSD Rewards
 
-PayPal [pays rewards](https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd) on $PYUSD held in a PayPal account, at an annual rate of 4% on December 15, variable. You opt in, hold at least 1 $PYUSD, and earn on your average daily balance, paid monthly in $PYUSD. PayPal pays the rewards. PayPal's page says $PYUSD is issued and held in custody by Paxos Trust Company. Eligibility is limited to markets shown in the PayPal app. Why payment companies pay for your balance is covered in [Stablecoins for Neobanks](/stablecoins-for-neobanks.html).
+PayPal [pays rewards](https://www.paypal.com/us/digital-wallet/manage-money/crypto/pyusd) on $PYUSD held in a PayPal account, at an annual rate of 4% on December 15, variable. You opt in, hold at least 1 $PYUSD, and earn on your average daily balance, paid monthly in $PYUSD. PayPal pays the rewards, and its page says $PYUSD is issued and held in custody by Paxos Trust Company. Eligibility is limited to markets shown in the PayPal app. [Stablecoins for Neobanks](/stablecoins-for-neobanks.html) covers why payment companies pay for your balance.
 
 ## Kraken Stablecoin Rewards
 
@@ -133,7 +135,9 @@ The page contradicts itself on who pays. Its FAQ calls the program "a loyalty in
 
 ## Binance Simple Earn
 
-Binance's Flexible Simple Earn is the one exchange product here that does lend your coins. Its [getting-started page](https://www.binance.com/en/support/faq/3bd1a6eba20a445da1e94bf6cfa52e80), updated November 13, 2026, says yields come from lending Simple Earn assets to other Binance users through its margin and loan products, and that extreme events could, in exceptional circumstances, cause partial or total loss. Redemptions are normally immediate but subject to daily limits. Binance's [$USDC Earn page](https://www.binance.com/en/earn/USDC) did not display a rate when we read it, so check in app. **Who can lose:** you, if Binance's margin borrowers default and Binance doesn't cover it, plus Binance's own custody risk.
+Binance's Flexible Simple Earn is the one exchange product here that does lend your coins. Its [getting-started page](https://www.binance.com/en/support/faq/3bd1a6eba20a445da1e94bf6cfa52e80), updated November 13, 2026, says yields come from lending Simple Earn assets to other Binance users through its margin and loan products, and that extreme events could, in exceptional circumstances, cause partial or total loss. Redemptions are normally immediate but subject to daily limits. Binance's [$USDC Earn page](https://www.binance.com/en/earn/USDC) did not display a rate when we read it, so check in app.
+
+**Who can lose the principal.** You, if Binance's margin borrowers default and Binance doesn't cover it, plus Binance's own custody risk.
 
 ## What to Avoid
 
@@ -171,4 +175,4 @@ Binance's Flexible Simple Earn is the one exchange product here that does lend y
 - **You want roughly 4.4% to 5.6% and know what you are underwriting:** Morpho vaults on Base (curator and borrower risk), Maple $syrupUSDC (institutional credit, non-US only) or Ethena $sUSDe (derivatives funding and exchange risk, not for US or EU residents). Split across them rather than picking the highest number.
 - **You see 10% or more on a dollar:** find out who is paying. In December 2026 the answers were leverage (Earn+) and a stressed pool paying depositors to stay ($stUSDS).
 
-None of these products is a bank account, and none carries deposit insurance. With 13-week T-bills at 4.39% and the plainest DeFi rates below that, anything paying more is paying you to hold a specific risk: a borrower who might default, a curator who might misjudge a market, a funding rate that might flip, or a company that might change its mind. Size each position as if that risk will happen. Our [yield aggregators](/yield-aggregators), [lending](/decentralized-lending) and [stablecoins](/stablecoins) listings track the wider market.
+None of these products is a bank account, and none carries deposit insurance. With 13-week T-bills at 4.39% and the plainest DeFi rates below that, anything paying more is paying you to hold one of the risks named above, so size each position as if that risk will happen. Our [yield aggregators](/yield-aggregators), [lending](/decentralized-lending) and [stablecoins](/stablecoins) listings track the wider market.
