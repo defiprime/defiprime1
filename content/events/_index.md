@@ -8,6 +8,7 @@ url: /events.html
 cascade:
   - target:
       kind: page
+    publishDate: 2000-01-01
     build:
       render: never
       list: local

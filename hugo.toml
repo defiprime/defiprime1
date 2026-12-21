@@ -2,8 +2,7 @@ baseURL = "https://defiprime.com"
 title = "DefiPrime.com"
 locale = "en-us"
 
-# Build future-dated content (needed for events with future dates)
-buildFuture = true
+buildFuture = false
 
 uglyURLs = true
 
